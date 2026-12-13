@@ -1,0 +1,13 @@
+transaction_id,date,amount,currency,status,is_fraud,risk_score,account_id,customer,merchant,channel,country,note,flag_reason
+DUMMY-TX-001,2026-12-08T08:10:00Z,2955.90,INR,Cleared,false,7,DUMMY-ACC-001,DUMMY-CUST-001,Example Grocery Store,Card present,US,Regular purchase,
+DUMMY-TX-002,2026-12-08T08:24:00Z,1064.62,INR,Cleared,false,9,DUMMY-ACC-002,DUMMY-CUST-002,Example Coffee Shop,Card present,US,Regular purchase,
+DUMMY-TX-003,2026-12-08T08:41:00Z,12124.20,INR,Review,false,64,DUMMY-ACC-003,DUMMY-CUST-003,Example Electronics,Online,US,Unusually high purchase,Unusually high purchase
+DUMMY-TX-004,2026-12-08T09:02:00Z,292.25,INR,Review,false,58,DUMMY-ACC-003,DUMMY-CUST-003,Example Digital Credits,Online,US,Small follow-up purchase,Small follow-up purchase
+DUMMY-TX-005,2026-12-08T09:03:00Z,354.88,INR,Review,false,61,DUMMY-ACC-003,DUMMY-CUST-003,Example Digital Credits,Online,US,Small follow-up purchase,Small follow-up purchase
+DUMMY-TX-006,2026-12-08T09:18:00Z,75066.50,INR,Flagged,true,97,DUMMY-ACC-004,DUMMY-CUST-004,Example Luxury Goods,Online,HK,High-risk international purchase,High-risk international purchase
+DUMMY-TX-007,2026-12-08T09:27:00Z,4350.35,INR,Cleared,false,12,DUMMY-ACC-005,DUMMY-CUST-005,Example Pharmacy,Card present,US,Regular purchase,
+DUMMY-TX-008,2026-12-08T09:44:00Z,51770.00,INR,Flagged,true,92,DUMMY-ACC-006,DUMMY-CUST-006,Example Gift Cards,Online,NG,Repeated high-value purchase,Repeated high-value purchase
+DUMMY-TX-009,2026-12-08T10:05:00Z,1578.15,INR,Cleared,false,8,DUMMY-ACC-007,DUMMY-CUST-007,Example Transit,Card present,US,Regular purchase,
+DUMMY-TX-010,2026-12-08T10:21:00Z,31354.25,INR,Review,false,74,DUMMY-ACC-008,DUMMY-CUST-008,Example Travel,Online,CA,Purchase outside normal pattern,Purchase outside normal pattern
+DUMMY-TX-011,2026-12-08T10:36:00Z,6679.16,INR,Cleared,false,15,DUMMY-ACC-009,DUMMY-CUST-009,Example Home Goods,Online,US,Regular purchase,
+DUMMY-TX-012,2026-12-08T10:49:00Z,104375.00,INR,Flagged,true,99,DUMMY-ACC-010,DUMMY-CUST-010,Example Electronics,Online,BR,Large overseas purchase,Large overseas purchase
